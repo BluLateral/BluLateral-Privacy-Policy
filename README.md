@@ -1,6 +1,6 @@
 PRIVACY POLICY
 
-Effective Date: 04/04/2026
+Effective Date: December 7, 2026
 
 BluTapp, Inc. ("BluLateral," "we," "us," or "our") provides the BluLateral mobile application (the "App"). This Privacy Policy explains what data the App collects, how we use it, how long we keep it, how it is deleted, and when it is shared.
 
