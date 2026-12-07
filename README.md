@@ -1,6 +1,6 @@
 PRIVACY POLICY
 
-Effective Date: 04/04/2026
+Effective Date: December 7, 2026
 
 BluTapp, Inc. ("BluLateral," "we," "us," or "our") provides the BluLateral mobile application (the "App"). This Privacy Policy explains what data the App collects, how we use it, how long we keep it, how it is deleted, and when it is shared.
 
@@ -32,7 +32,9 @@ We use this data only to operate live sessions and keep connected devices synchr
 
 ### 1.3 Analytics and Crash Diagnostics
 
-In release versions of the App, we use Google Analytics for Firebase and Firebase Crashlytics. These services may collect pseudonymous technical data, including:
+BluLateral app version 2.0.0 and later no longer include Google Analytics for Firebase or Firebase Crashlytics. These versions do not send app analytics or in-app crash reports to those services. The live session data described in section 1.2 is still used to operate and synchronize sessions.
+
+Older app versions that include Google Analytics for Firebase and Firebase Crashlytics may send pseudonymous technical data to those services, including:
 
 - Firebase app or installation identifiers
 - Crashlytics installation UUIDs
@@ -42,7 +44,7 @@ In release versions of the App, we use Google Analytics for Firebase and Firebas
 - approximate location inferred by Google from IP address
 - advertising identifiers where permitted by the device, platform, and Google/Firebase settings
 
-The App does not set a Google Analytics user ID, does not set Firebase Analytics custom user properties, and does not set a Crashlytics user identifier. We do not intentionally send your display name, raw session code, or custom end-of-session message to Google Analytics or Crashlytics. We do not intentionally collect precise GPS location through the App.
+In older versions that include these services, the App does not set a Google Analytics user ID, Firebase Analytics custom user properties, or a Crashlytics user identifier. We do not intentionally send your display name, raw session code, or custom end-of-session message to Google Analytics or Crashlytics. We do not intentionally collect precise GPS location through the App.
 
 ## 2. How We Use Data
 
@@ -51,8 +53,8 @@ We use data to:
 - operate the App and live sessions
 - allow participants to join, rejoin, and resume sessions
 - keep session state synchronized across devices
-- understand high-level App usage and improve the App
-- diagnose crashes, bugs, and connectivity issues
+- understand high-level App usage and diagnose crashes through Firebase telemetry from older app versions that include it
+- investigate bugs and connectivity issues
 - protect the security and integrity of the App
 - comply with legal obligations
 
@@ -60,7 +62,7 @@ We use data to:
 
 We share data only as needed to provide the App:
 
-- with Google, for Google Analytics for Firebase and Firebase Crashlytics
+- with Google, for Google Analytics for Firebase and Firebase Crashlytics in older app versions that include them
 - with our EMQX MQTT service, which transmits live session data and retains the latest session command and status messages so devices can join or rejoin with current session state
 - with service providers, advisors, or authorities when reasonably necessary to comply with law, protect rights or safety, or enforce our policies
 - in connection with a merger, financing, acquisition, or sale of business assets
@@ -74,8 +76,8 @@ We retain different categories of data for different periods:
 - Active session code stored locally on the device: until the session ends, at which point the App clears it from local storage.
 - Display name, selected role, and saved facilitator end-of-session message stored locally on the device: until you delete the App or clear the App's local storage.
 - EMQX retained session messages: the latest retained session command and status messages for each session topic remain in the broker until they are overwritten or manually deleted. These retained messages can include the session code, display name, device identifier, device status, session-control settings, and optional end-of-session message.
-- Google Analytics for Firebase data: 2 months.
-- Firebase Crashlytics data: 90 days before removal begins, according to Firebase documentation.
+- Google Analytics for Firebase data from older app versions: 2 months.
+- Firebase Crashlytics data from older app versions: 90 days before removal begins, according to Firebase documentation.
 - We may retain limited data longer if required by law, to investigate abuse, or to protect the security of the App.
 
 ## 5. How Data Is Deleted
@@ -89,7 +91,7 @@ Because the App does not use end-user accounts, there is no separate account-del
 
 ## 6. Your Choices
 
-- You may limit certain advertising identifiers through your mobile operating system settings.
+- In older app versions that use Firebase Analytics, you may limit certain advertising identifiers through your mobile operating system settings.
 - If you do not want local App data to remain on your device, delete the App or clear its local storage after use.
 - If you want retained MQTT broker session data deleted, contact us using the email address below.
 
@@ -99,7 +101,7 @@ We use reasonable administrative, technical, and organizational measures to prot
 
 ## 8. International Data Transfers
 
-Our service providers, including Google/Firebase and our MQTT infrastructure providers, may process data in countries other than your own, including the United States. Where required, we rely on applicable contractual and legal safeguards for those transfers.
+Our service providers, including Google/Firebase for older app versions and our MQTT infrastructure providers, may process data in countries other than your own, including the United States. Where required, we rely on applicable contractual and legal safeguards for those transfers.
 
 ## 9. Children's Privacy
 
